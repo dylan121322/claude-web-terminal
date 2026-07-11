@@ -1,0 +1,13 @@
+{
+  "name": "claude-web-terminal",
+  "version": "1.0.0",
+  "description": "Web terminal for Claude Code CLI with S-TOTP auth",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "node-pty": "^1.0.0",
+    "ws": "^8.16.0"
+  }
+}
